@@ -31,7 +31,7 @@ it reports deviations; a separate consumer decides what to do.
 
 Newline-delimited JSON events to stdout, a file, or a unix socket. Each event carries: timestamp,
 event class, actor (pid / exe / user), target (path or endpoint), and a deviation score with a
-reason (e.g. "new outbound endpoint 52.1.2.3:443 from exe /usr/bin/foo").
+reason (e.g. "new outbound endpoint 203.0.113.1:443 from exe /usr/bin/foo").
 
 ## Guardrails / non-goals
 

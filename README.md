@@ -39,7 +39,7 @@ A sample event:
 
 ```json
 {"timestamp":1797216349400,"class":"network","action":"outbound_observed",
- "actor":{"pid":842128,"exe":"/home/hermes/dev/novel-client","user":"hermes"},
+ "actor":{"pid":842128,"exe":"/usr/local/bin/novel-client","user":"deploy"},
  "target":"tcp://127.0.0.1:48723","metrics":{},
  "deviation_score":0.95,"reason":"new outbound_observed endpoint tcp://127.0.0.1:48723 for executable/user"}
 ```
